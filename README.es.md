@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Carteira em Simulação](guia/assets/banner-es.jpg)](https://inematds.github.io/carteira-em-simulacao/guia/es/)
+[![Carteira em Simulação](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-carteira-em-simulacao/guia/es/)
 
 > **Mide antes de confiar.** Este kit es un ejercicio educativo con datos ficticios. No es una recomendación de inversión. Lee archivos locales, sin usar un bróker, consultar cotizaciones por internet ni enviar órdenes reales. Las cifras de ejemplo no predicen ganancias.
 
@@ -10,13 +10,13 @@
 
 Quieres saber cómo se comparan las decisiones de un agente con seguir un índice de principio a fin. Este kit local reproduce compras y ventas de ejemplo a partir de dos tablas. Descuenta una comisión por operación, muestra la mayor caída y señala las decisiones sin justificación escrita. Para usarlo solo necesitas Python y los datos ficticios incluidos.
 
-[Guía y ruta de aprendizaje](https://inematds.github.io/carteira-em-simulacao/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Simulador](simulador.py)
+[Guía y ruta de aprendizaje](https://linnoff88-dev.github.io/arckhe-carteira-em-simulacao/guia/es/) · [Construir desde cero](PLAYBOOK.es.md) · [Simulador](simulador.py)
 
 **Solicitud para empezar con tu IA:** Lee este repositorio, ejecuta los tres ejemplos con datos ficticios y compara el saldo final, la referencia, las comisiones y la peor caída. Muestra qué decisiones quedaron sin justificación escrita. Mantén todo en la computadora. Las respuestas del kit están en portugués. Tradúcelas al español para la persona que lo usa.
 
 ## Instalación técnica
 
-Python 3.12.3 verificado en Linux el 22/12/2026. No se necesitan paquetes adicionales ni una cuenta. La dirección para descargar el código es https://github.com/inematds/carteira-em-simulacao.
+Python 3.12.3 verificado en Linux el 22/12/2026. No se necesitan paquetes adicionales ni una cuenta. La dirección para descargar el código es https://github.com/linnoff88-dev/arckhe-carteira-em-simulacao.
 
 ## Antes de empezar
 
@@ -27,7 +27,7 @@ Las salidas del kit están en portugués.
 1. 🧠 Descarga el kit y entra en la carpeta.
 
    ```sh
-   git clone https://github.com/inematds/carteira-em-simulacao.git
+   git clone https://github.com/linnoff88-dev/arckhe-carteira-em-simulacao.git
    cd carteira-em-simulacao
    ```
 
@@ -66,4 +66,4 @@ Los informes completos están en [exemplos](exemplos/). El saldo y la caída inc
 - La ejecución usa el precio de la fila del activo en la fecha de la decisión. Separa de antemano los precios disponibles al momento de decidir si quieres evitar usar información futura. Las órdenes del mismo día se ejecutan en el orden en que aparecen en el archivo.
 - El ejercicio usa una sola moneda, una comisión fija y posiciones largas. El cálculo excluye los dividendos, los impuestos, la diferencia entre el precio solicitado y el de ejecución, las opciones y la liquidación forzada. El saldo final valora las posiciones abiertas al precio de la última sesión.
 
-[Trade com Agentes](https://inematds.github.io/trade-com-agentes/guia/) documenta la organización de otro desafío de siete sesiones bursátiles. Aquí tienes una forma reproducible de medir decisiones que ya quedaron registradas.
+[Trade com Agentes](https://linnoff88-dev.github.io/arckhe-carteira-em-simulacao/guia/) documenta la organización de otro desafío de siete sesiones bursátiles. Aquí tienes una forma reproducible de medir decisiones que ya quedaron registradas.

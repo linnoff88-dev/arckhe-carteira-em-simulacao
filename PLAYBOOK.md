@@ -20,7 +20,7 @@ Preços diários + decisões registradas → validação → caixa e posições 
 1. 🧠 Em uma pasta vazia, copie o código e os exemplos que serão montados.
 
    ```sh
-   git clone https://github.com/inematds/carteira-em-simulacao.git origem
+   git clone https://github.com/linnoff88-dev/arckhe-carteira-em-simulacao.git origem
    mkdir laboratorio
    cp origem/simulador.py laboratorio/
    cp -r origem/exemplos origem/tests laboratorio/

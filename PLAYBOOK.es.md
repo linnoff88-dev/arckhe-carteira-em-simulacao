@@ -20,7 +20,7 @@ Precios diarios + decisiones registradas → validación → efectivo y posicion
 1. 🧠 En una carpeta vacía, copia el código y los ejemplos que vas a usar.
 
    ```sh
-   git clone https://github.com/inematds/carteira-em-simulacao.git origem
+   git clone https://github.com/linnoff88-dev/arckhe-carteira-em-simulacao.git origem
    mkdir laboratorio
    cp origem/simulador.py laboratorio/
    cp -r origem/exemplos origem/tests laboratorio/
